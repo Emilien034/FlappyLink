@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7267073072479021122}
+  - component: {fileID: 8704552103545089010}
   m_Layer: 0
   m_Name: Pillars
   m_TagString: Untagged
@@ -34,6 +35,19 @@ Transform:
   - {fileID: 2502404945312835078}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8704552103545089010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2744458840349671594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae9ee7c73ff592241970eefcfd76d7bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarMoveScript
+  pillarSpeed: 4
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0
@@ -182,7 +196,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6258077861964926045}
   - component: {fileID: 7279130052667627240}
-  - component: {fileID: 1101215625948663190}
   m_Layer: 0
   m_Name: Middle
   m_TagString: Untagged
@@ -251,18 +264,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2.732756}
   m_EdgeRadius: 0
---- !u!114 &1101215625948663190
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7414276281052195186}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad402f309b5a74d85af911f84814787a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TriggerScoreScript
 --- !u!1 &7583593795648561379
 GameObject:
   m_ObjectHideFlags: 0

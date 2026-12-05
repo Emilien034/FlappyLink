@@ -298,7 +298,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 88479eb8e9573db4cb3ce3281f757a98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyingScript
-  jumpForce: 3
+  jumpForce: 4
 --- !u!1 &282151271
 GameObject:
   m_ObjectHideFlags: 0
@@ -1418,6 +1418,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1570251902}
+  - component: {fileID: 1570251903}
   m_Layer: 0
   m_Name: PillarSpawner
   m_TagString: Untagged
@@ -1440,6 +1441,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1570251903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570251900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa96cc44508c48349a5b1755a2cb48c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
+  pillars: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
