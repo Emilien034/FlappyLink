@@ -7,5 +7,10 @@ public class PillarMoveScript : MonoBehaviour
     void Update()
     {
         transform.position += Vector3.left * (pillarSpeed * Time.deltaTime);
+
+        if (transform.position.x <= -11)
+        {
+            Destroy(gameObject);
+        }
     }
 }
