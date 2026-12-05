@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class GameManagerScript : MonoBehaviour
 {
     [SerializeField] private GameObject gameOverUI;
+    [SerializeField] private GameObject startUI;
     public int score;
     
     
@@ -22,6 +23,7 @@ public class GameManagerScript : MonoBehaviour
         if (Input.GetKey("space") && Time.timeScale == 0)
         {
             Time.timeScale = 1;
+            startUI.SetActive(false);
         }
     }
 
