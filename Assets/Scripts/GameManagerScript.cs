@@ -6,18 +6,28 @@ public class GameManagerScript : MonoBehaviour
     [SerializeField] private GameObject gameOverUI;
     public int score;
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    
     public void IncrementScore()
     {
         score++;
     }
     void Start()
     {
+        Time.timeScale = 0;
         gameOverUI.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (Input.GetKey("space") && Time.timeScale == 0)
+        {
+            Time.timeScale = 1;
+        }
     }
 
     public void EndGame()
     {
+        Time.timeScale = 0;
         gameOverUI.SetActive(true);
     }
 
